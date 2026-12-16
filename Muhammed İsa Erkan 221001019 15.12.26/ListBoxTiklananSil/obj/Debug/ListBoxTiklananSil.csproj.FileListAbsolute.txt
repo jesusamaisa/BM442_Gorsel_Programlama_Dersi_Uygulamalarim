@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\bin\Debug\ListBoxTiklananSil.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\bin\Debug\ListBoxTiklananSil.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\bin\Debug\ListBoxTiklananSil.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\obj\Debug\ListBoxTiklananSil.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\obj\Debug\ListBoxTiklananSil.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\obj\Debug\ListBoxTiklananSil.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\obj\Debug\ListBoxTiklananSil.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\obj\Debug\ListBoxTiklananSil.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxTiklananSil\obj\Debug\ListBoxTiklananSil.pdb

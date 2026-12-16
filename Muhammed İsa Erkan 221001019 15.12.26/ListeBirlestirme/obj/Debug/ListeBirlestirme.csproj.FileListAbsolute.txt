@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\bin\Debug\ListeBirlestirme.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\bin\Debug\ListeBirlestirme.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\bin\Debug\ListeBirlestirme.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\obj\Debug\ListeBirlestirme.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\obj\Debug\ListeBirlestirme.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\obj\Debug\ListeBirlestirme.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\obj\Debug\ListeBirlestirme.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\obj\Debug\ListeBirlestirme.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListeBirlestirme\obj\Debug\ListeBirlestirme.pdb

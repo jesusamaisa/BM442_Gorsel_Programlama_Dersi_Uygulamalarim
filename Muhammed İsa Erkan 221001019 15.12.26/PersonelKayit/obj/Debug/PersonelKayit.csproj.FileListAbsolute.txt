@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\bin\Debug\PersonelKayit.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\bin\Debug\PersonelKayit.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\bin\Debug\PersonelKayit.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\obj\Debug\PersonelKayit.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\obj\Debug\PersonelKayit.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\obj\Debug\PersonelKayit.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\obj\Debug\PersonelKayit.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\obj\Debug\PersonelKayit.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PersonelKayit\obj\Debug\PersonelKayit.pdb

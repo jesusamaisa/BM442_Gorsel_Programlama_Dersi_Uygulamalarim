@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\bin\Debug\SiraliListe.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\bin\Debug\SiraliListe.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\bin\Debug\SiraliListe.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\obj\Debug\SiraliListe.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\obj\Debug\SiraliListe.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\obj\Debug\SiraliListe.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\obj\Debug\SiraliListe.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\obj\Debug\SiraliListe.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\SiraliListe\obj\Debug\SiraliListe.pdb

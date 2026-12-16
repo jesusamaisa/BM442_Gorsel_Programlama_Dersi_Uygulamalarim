@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\bin\Debug\ComboBoxFont.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\bin\Debug\ComboBoxFont.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\bin\Debug\ComboBoxFont.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\obj\Debug\ComboBoxFont.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\obj\Debug\ComboBoxFont.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\obj\Debug\ComboBoxFont.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\obj\Debug\ComboBoxFont.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\obj\Debug\ComboBoxFont.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxFont\obj\Debug\ComboBoxFont.pdb

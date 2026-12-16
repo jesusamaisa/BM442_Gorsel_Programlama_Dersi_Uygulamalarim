@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\bin\Debug\PanelKaydirma.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\bin\Debug\PanelKaydirma.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\bin\Debug\PanelKaydirma.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\obj\Debug\PanelKaydirma.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\obj\Debug\PanelKaydirma.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\obj\Debug\PanelKaydirma.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\obj\Debug\PanelKaydirma.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\obj\Debug\PanelKaydirma.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\PanelKaydirma\obj\Debug\PanelKaydirma.pdb

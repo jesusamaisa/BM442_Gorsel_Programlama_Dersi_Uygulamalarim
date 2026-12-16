@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\bin\Debug\GroupBoxAskerlik.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\bin\Debug\GroupBoxAskerlik.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\bin\Debug\GroupBoxAskerlik.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\obj\Debug\GroupBoxAskerlik.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\obj\Debug\GroupBoxAskerlik.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\obj\Debug\GroupBoxAskerlik.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\obj\Debug\GroupBoxAskerlik.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\obj\Debug\GroupBoxAskerlik.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\GroupBoxAskerlik\obj\Debug\GroupBoxAskerlik.pdb

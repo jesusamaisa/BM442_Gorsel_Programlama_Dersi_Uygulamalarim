@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\bin\Debug\CokSecimliListe.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\bin\Debug\CokSecimliListe.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\bin\Debug\CokSecimliListe.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\obj\Debug\CokSecimliListe.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\obj\Debug\CokSecimliListe.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\obj\Debug\CokSecimliListe.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\obj\Debug\CokSecimliListe.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\obj\Debug\CokSecimliListe.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\CokSecimliListe\obj\Debug\CokSecimliListe.pdb

@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\bin\Debug\ListBoxMetotlari.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\bin\Debug\ListBoxMetotlari.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\bin\Debug\ListBoxMetotlari.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\obj\Debug\ListBoxMetotlari.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\obj\Debug\ListBoxMetotlari.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\obj\Debug\ListBoxMetotlari.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\obj\Debug\ListBoxMetotlari.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\obj\Debug\ListBoxMetotlari.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ListBoxMetotlari\obj\Debug\ListBoxMetotlari.pdb

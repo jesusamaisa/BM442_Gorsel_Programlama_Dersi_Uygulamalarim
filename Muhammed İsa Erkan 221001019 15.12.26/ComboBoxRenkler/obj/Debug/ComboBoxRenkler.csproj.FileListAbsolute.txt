@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\bin\Debug\ComboBoxRenkler.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\bin\Debug\ComboBoxRenkler.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\bin\Debug\ComboBoxRenkler.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\obj\Debug\ComboBoxRenkler.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\obj\Debug\ComboBoxRenkler.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\obj\Debug\ComboBoxRenkler.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\obj\Debug\ComboBoxRenkler.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\obj\Debug\ComboBoxRenkler.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxRenkler\obj\Debug\ComboBoxRenkler.pdb

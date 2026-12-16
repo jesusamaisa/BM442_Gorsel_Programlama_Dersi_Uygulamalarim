@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\bin\Debug\ComboBoxNesne.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\bin\Debug\ComboBoxNesne.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\bin\Debug\ComboBoxNesne.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\obj\Debug\ComboBoxNesne.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\obj\Debug\ComboBoxNesne.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\obj\Debug\ComboBoxNesne.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\obj\Debug\ComboBoxNesne.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\obj\Debug\ComboBoxNesne.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\ComboBoxNesne\obj\Debug\ComboBoxNesne.pdb

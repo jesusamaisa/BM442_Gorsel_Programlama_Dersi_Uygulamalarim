@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\bin\Debug\OgrenciListeleri.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\bin\Debug\OgrenciListeleri.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\bin\Debug\OgrenciListeleri.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\obj\Debug\OgrenciListeleri.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\obj\Debug\OgrenciListeleri.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\obj\Debug\OgrenciListeleri.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\obj\Debug\OgrenciListeleri.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\obj\Debug\OgrenciListeleri.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 15.12.26\OgrenciListeleri\obj\Debug\OgrenciListeleri.pdb
