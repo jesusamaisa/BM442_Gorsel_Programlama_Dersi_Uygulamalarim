@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\bin\Debug\PikselIslemleri.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\bin\Debug\PikselIslemleri.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\bin\Debug\PikselIslemleri.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\obj\Debug\PikselIslemleri.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\obj\Debug\PikselIslemleri.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\obj\Debug\PikselIslemleri.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\obj\Debug\PikselIslemleri.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\obj\Debug\PikselIslemleri.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PikselIslemleri\obj\Debug\PikselIslemleri.pdb

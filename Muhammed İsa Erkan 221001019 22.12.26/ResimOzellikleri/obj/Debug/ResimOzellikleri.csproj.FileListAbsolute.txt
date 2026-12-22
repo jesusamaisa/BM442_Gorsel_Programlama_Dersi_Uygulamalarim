@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\bin\Debug\ResimOzellikleri.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\bin\Debug\ResimOzellikleri.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\bin\Debug\ResimOzellikleri.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\obj\Debug\ResimOzellikleri.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\obj\Debug\ResimOzellikleri.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\obj\Debug\ResimOzellikleri.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\obj\Debug\ResimOzellikleri.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\obj\Debug\ResimOzellikleri.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimOzellikleri\obj\Debug\ResimOzellikleri.pdb

@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\bin\Debug\ResimSecme.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\bin\Debug\ResimSecme.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\bin\Debug\ResimSecme.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\obj\Debug\ResimSecme.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\obj\Debug\ResimSecme.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\obj\Debug\ResimSecme.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\obj\Debug\ResimSecme.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\obj\Debug\ResimSecme.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\ResimSecme\obj\Debug\ResimSecme.pdb

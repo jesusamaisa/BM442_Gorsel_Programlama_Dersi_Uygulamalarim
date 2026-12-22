@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\bin\Debug\SleepGecikme.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\bin\Debug\SleepGecikme.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\bin\Debug\SleepGecikme.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\obj\Debug\SleepGecikme.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\obj\Debug\SleepGecikme.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\obj\Debug\SleepGecikme.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\obj\Debug\SleepGecikme.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\obj\Debug\SleepGecikme.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\SleepGecikme\obj\Debug\SleepGecikme.pdb

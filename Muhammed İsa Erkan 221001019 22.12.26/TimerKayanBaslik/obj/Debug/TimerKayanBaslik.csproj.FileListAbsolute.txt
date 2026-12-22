@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\bin\Debug\TimerKayanBaslik.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\bin\Debug\TimerKayanBaslik.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\bin\Debug\TimerKayanBaslik.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\obj\Debug\TimerKayanBaslik.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\obj\Debug\TimerKayanBaslik.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\obj\Debug\TimerKayanBaslik.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\obj\Debug\TimerKayanBaslik.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\obj\Debug\TimerKayanBaslik.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerKayanBaslik\obj\Debug\TimerKayanBaslik.pdb

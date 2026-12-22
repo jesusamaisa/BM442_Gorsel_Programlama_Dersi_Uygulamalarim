@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\bin\Debug\TimerRenkDegisimi.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\bin\Debug\TimerRenkDegisimi.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\bin\Debug\TimerRenkDegisimi.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\obj\Debug\TimerRenkDegisimi.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\obj\Debug\TimerRenkDegisimi.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\obj\Debug\TimerRenkDegisimi.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\obj\Debug\TimerRenkDegisimi.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\obj\Debug\TimerRenkDegisimi.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\TimerRenkDegisimi\obj\Debug\TimerRenkDegisimi.pdb

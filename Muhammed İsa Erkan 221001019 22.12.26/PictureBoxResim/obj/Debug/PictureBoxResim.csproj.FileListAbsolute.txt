@@ -1,0 +1,9 @@
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\bin\Debug\PictureBoxResim.exe.config
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\bin\Debug\PictureBoxResim.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\bin\Debug\PictureBoxResim.pdb
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\obj\Debug\PictureBoxResim.csproj.AssemblyReference.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\obj\Debug\PictureBoxResim.Properties.Resources.resources
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\obj\Debug\PictureBoxResim.csproj.GenerateResource.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\obj\Debug\PictureBoxResim.csproj.CoreCompileInputs.cache
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\obj\Debug\PictureBoxResim.exe
+C:\Users\muham\OneDrive\Desktop\Muhammed İsa Erkan 221001019 22.12.26\PictureBoxResim\obj\Debug\PictureBoxResim.pdb

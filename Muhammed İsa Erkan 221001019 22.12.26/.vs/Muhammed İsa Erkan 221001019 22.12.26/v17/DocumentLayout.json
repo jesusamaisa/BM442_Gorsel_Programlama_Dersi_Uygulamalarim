@@ -1,0 +1,894 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ImageList\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ImageList\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ImageList\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DomainUpDown\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DateTimePicker\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TrackBarResim\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TrackBarResim\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TrackBarResim\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TrackBarResim\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerRenkDegisimi\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TimerRenkDegisimi\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerRenkDegisimi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TimerRenkDegisimi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerKayanBaslik\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TimerKayanBaslik\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerKayanBaslik\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TimerKayanBaslik\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\Splitter\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Splitter\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\Splitter\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Splitter\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SleepGecikme\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SleepGecikme\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SleepGecikme\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SleepGecikme\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimSecme\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimSecme\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimSecme\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimSecme\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimParcalama\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimParcalama\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimParcalama\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimParcalama\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimOzellikleri\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimOzellikleri\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimOzellikleri\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimOzellikleri\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimDondurme\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimDondurme\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimDondurme\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ResimDondurme\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ProgressBar\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProgressBar\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ProgressBar\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProgressBar\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PikselIslemleri\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PikselIslemleri\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PikselIslemleri\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PikselIslemleri\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PictureBoxResim\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PictureBoxResim\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NumericUpDown\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PictureBoxResim\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NumericUpDown\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NumericUpDown\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NumericUpDown\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MonthCalendar\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MonthCalendar\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MonthCalendar\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MonthCalendar\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ImageList\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DomainUpDown\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DomainUpDown\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DomainUpDown\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DateTimePicker\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DateTimePicker\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DateTimePicker\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\NumericUpDown.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:NumericUpDown\\NumericUpDown.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerKayanBaslik\\README.md",
+              "RelativeDocumentMoniker": "TimerKayanBaslik\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerKayanBaslik\\README.md",
+              "RelativeToolTip": "TimerKayanBaslik\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:29:12.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\Splitter\\README.md",
+              "RelativeDocumentMoniker": "Splitter\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\Splitter\\README.md",
+              "RelativeToolTip": "Splitter\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:28:34.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\Splitter\\Program.cs",
+              "RelativeDocumentMoniker": "Splitter\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\Splitter\\Program.cs",
+              "RelativeToolTip": "Splitter\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:28:33.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\README.md",
+              "RelativeDocumentMoniker": "SleepGecikme\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\README.md",
+              "RelativeToolTip": "SleepGecikme\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:27:50.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Program.cs",
+              "RelativeDocumentMoniker": "SleepGecikme\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Program.cs",
+              "RelativeToolTip": "SleepGecikme\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:27:47.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Program.cs",
+              "RelativeDocumentMoniker": "DateTimePicker\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Program.cs",
+              "RelativeToolTip": "DateTimePicker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:16:20.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Program.cs",
+              "RelativeDocumentMoniker": "DomainUpDown\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Program.cs",
+              "RelativeToolTip": "DomainUpDown\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:17:42.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Program.cs",
+              "RelativeDocumentMoniker": "ImageList\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Program.cs",
+              "RelativeToolTip": "ImageList\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:18:25.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Form1.cs",
+              "RelativeDocumentMoniker": "ImageList\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Form1.cs",
+              "RelativeToolTip": "ImageList\\Form1.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:18:21.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "ImageList\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\Form1.Designer.cs",
+              "RelativeToolTip": "ImageList\\Form1.Designer.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:18:23.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerKayanBaslik\\Program.cs",
+              "RelativeDocumentMoniker": "TimerKayanBaslik\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerKayanBaslik\\Program.cs",
+              "RelativeToolTip": "TimerKayanBaslik\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:29:45.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerRenkDegisimi\\README.md",
+              "RelativeDocumentMoniker": "TimerRenkDegisimi\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerRenkDegisimi\\README.md",
+              "RelativeToolTip": "TimerRenkDegisimi\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:30:01.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerRenkDegisimi\\Program.cs",
+              "RelativeDocumentMoniker": "TimerRenkDegisimi\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TimerRenkDegisimi\\Program.cs",
+              "RelativeToolTip": "TimerRenkDegisimi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:30:10.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TrackBarResim\\Program.cs",
+              "RelativeDocumentMoniker": "TrackBarResim\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TrackBarResim\\Program.cs",
+              "RelativeToolTip": "TrackBarResim\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:30:43.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TrackBarResim\\README.md",
+              "RelativeDocumentMoniker": "TrackBarResim\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\TrackBarResim\\README.md",
+              "RelativeToolTip": "TrackBarResim\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:30:25.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SleepGecikme\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Form1.Designer.cs",
+              "RelativeToolTip": "SleepGecikme\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:27:46.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Form1.cs",
+              "RelativeDocumentMoniker": "SleepGecikme\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\SleepGecikme\\Form1.cs",
+              "RelativeToolTip": "SleepGecikme\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:27:45.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimSecme\\Program.cs",
+              "RelativeDocumentMoniker": "ResimSecme\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimSecme\\Program.cs",
+              "RelativeToolTip": "ResimSecme\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:27:24.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimSecme\\README.md",
+              "RelativeDocumentMoniker": "ResimSecme\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimSecme\\README.md",
+              "RelativeToolTip": "ResimSecme\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:26:45.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimParcalama\\Program.cs",
+              "RelativeDocumentMoniker": "ResimParcalama\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimParcalama\\Program.cs",
+              "RelativeToolTip": "ResimParcalama\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:26:32.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimParcalama\\README.md",
+              "RelativeDocumentMoniker": "ResimParcalama\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimParcalama\\README.md",
+              "RelativeToolTip": "ResimParcalama\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:26:00.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimOzellikleri\\Program.cs",
+              "RelativeDocumentMoniker": "ResimOzellikleri\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimOzellikleri\\Program.cs",
+              "RelativeToolTip": "ResimOzellikleri\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:25:32.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimOzellikleri\\README.md",
+              "RelativeDocumentMoniker": "ResimOzellikleri\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimOzellikleri\\README.md",
+              "RelativeToolTip": "ResimOzellikleri\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:25:16.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimDondurme\\Program.cs",
+              "RelativeDocumentMoniker": "ResimDondurme\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimDondurme\\Program.cs",
+              "RelativeToolTip": "ResimDondurme\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:24:54.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimDondurme\\README.md",
+              "RelativeDocumentMoniker": "ResimDondurme\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ResimDondurme\\README.md",
+              "RelativeToolTip": "ResimDondurme\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:24:31.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ProgressBar\\README.md",
+              "RelativeDocumentMoniker": "ProgressBar\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ProgressBar\\README.md",
+              "RelativeToolTip": "ProgressBar\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:23:19.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ProgressBar\\Program.cs",
+              "RelativeDocumentMoniker": "ProgressBar\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ProgressBar\\Program.cs",
+              "RelativeToolTip": "ProgressBar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:22:47.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\README.md",
+              "RelativeDocumentMoniker": "PikselIslemleri\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\README.md",
+              "RelativeToolTip": "PikselIslemleri\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:21:54.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Program.cs",
+              "RelativeDocumentMoniker": "PikselIslemleri\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Program.cs",
+              "RelativeToolTip": "PikselIslemleri\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:21:52.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "PikselIslemleri\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Form1.Designer.cs",
+              "RelativeToolTip": "PikselIslemleri\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:21:51.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Form1.cs",
+              "RelativeDocumentMoniker": "PikselIslemleri\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PikselIslemleri\\Form1.cs",
+              "RelativeToolTip": "PikselIslemleri\\Form1.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:21:48.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\README.md",
+              "RelativeDocumentMoniker": "PictureBoxResim\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\README.md",
+              "RelativeToolTip": "PictureBoxResim\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:20:35.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\Program.cs",
+              "RelativeDocumentMoniker": "PictureBoxResim\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\Program.cs",
+              "RelativeToolTip": "PictureBoxResim\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:20:34.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\Form1.cs",
+              "RelativeDocumentMoniker": "PictureBoxResim\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\PictureBoxResim\\Form1.cs",
+              "RelativeToolTip": "PictureBoxResim\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:20:21.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\README.md",
+              "RelativeDocumentMoniker": "MonthCalendar\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\README.md",
+              "RelativeToolTip": "MonthCalendar\\README.md",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:19:32.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Program.cs",
+              "RelativeDocumentMoniker": "MonthCalendar\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Program.cs",
+              "RelativeToolTip": "MonthCalendar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:19:17.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "DomainUpDown\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Form1.Designer.cs",
+              "RelativeToolTip": "DomainUpDown\\Form1.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:17:38.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Form1.cs",
+              "RelativeDocumentMoniker": "NumericUpDown\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Form1.cs",
+              "RelativeToolTip": "NumericUpDown\\Form1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:30:03.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "NumericUpDown\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Form1.Designer.cs",
+              "RelativeToolTip": "NumericUpDown\\Form1.Designer.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:30:39.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Program.cs",
+              "RelativeDocumentMoniker": "NumericUpDown\\Program.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\Program.cs",
+              "RelativeToolTip": "NumericUpDown\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:00:16.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\README.md",
+              "RelativeDocumentMoniker": "NumericUpDown\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\README.md",
+              "RelativeToolTip": "NumericUpDown\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T12:29:54.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\README.md",
+              "RelativeDocumentMoniker": "ImageList\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\ImageList\\README.md",
+              "RelativeToolTip": "ImageList\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:18:38.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Form1.cs",
+              "RelativeDocumentMoniker": "MonthCalendar\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Form1.cs",
+              "RelativeToolTip": "MonthCalendar\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:19:14.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MonthCalendar\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\MonthCalendar\\Form1.Designer.cs",
+              "RelativeToolTip": "MonthCalendar\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:19:16.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Form1.cs",
+              "RelativeDocumentMoniker": "DomainUpDown\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\Form1.cs",
+              "RelativeToolTip": "DomainUpDown\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:17:36.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\README.md",
+              "RelativeDocumentMoniker": "DomainUpDown\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DomainUpDown\\README.md",
+              "RelativeToolTip": "DomainUpDown\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:17:09.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\README.md",
+              "RelativeDocumentMoniker": "DateTimePicker\\README.md",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\README.md",
+              "RelativeToolTip": "DateTimePicker\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-22T13:16:22.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "DateTimePicker\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Form1.Designer.cs",
+              "RelativeToolTip": "DateTimePicker\\Form1.Designer.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:41:18.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Form1.cs",
+              "RelativeDocumentMoniker": "DateTimePicker\\Form1.cs",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\DateTimePicker\\Form1.cs",
+              "RelativeToolTip": "DateTimePicker\\Form1.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:41:15.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "NumericUpDown.csproj",
+              "DocumentMoniker": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\NumericUpDown.csproj",
+              "RelativeDocumentMoniker": "NumericUpDown\\NumericUpDown.csproj",
+              "ToolTip": "C:\\Users\\muham\\OneDrive\\Desktop\\Muhammed \u0130sa Erkan 221001019 22.12.26\\NumericUpDown\\NumericUpDown.csproj",
+              "RelativeToolTip": "NumericUpDown\\NumericUpDown.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-22T12:41:01.776Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
